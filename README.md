@@ -38,9 +38,3 @@ L’application calcule aussi les normes des vecteurs AB, AC et AD.
    - l’angle (en °).
 
 > Si un champ est vide, l’application affiche : **« Remplir toutes les cases ! »**
-
-Aucune licence n’est définie pour le moment.
-
-## Auteur
-
-Mention UI : **Romu pour Steco Ind.**
