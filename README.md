@@ -1,6 +1,6 @@
 # Angle dièdre v2.2
 
-![Capture d'écran de l'application](<CADW.png>)
+![Capture d'écran de l'application](<CADW>)
 
 
 Application Windows Forms (.NET Framework 4.8) pour calculer l’angle de pliage (angle dièdre) à partir de 3 vecteurs 3D :
